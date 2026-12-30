@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "pseudonym": "demo-001",
+  "answers": [
+    {"question_id": "Q1", "status": "answered", "text": "B"},
+    {"question_id": "Q2", "status": "answered", "text": "2.18"},
+    {"question_id": "Q3", "status": "answered", "text": "95% of intervals contain the parameter. I think this interval has a 95% probability?"}
+  ]
+}

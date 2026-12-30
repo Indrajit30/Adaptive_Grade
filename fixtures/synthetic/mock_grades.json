@@ -1,0 +1,9 @@
+{
+  "simulated": true,
+  "answer_text": "95% of intervals contain the parameter. I think this interval has a 95% probability?",
+  "flags": ["SIMULATED", "AMBIGUOUS_INTERPRETATION"],
+  "criteria": [
+    {"id": "concept", "points": "3.00", "reason": "Fixed synthetic fixture: mentions repeated intervals."},
+    {"id": "interpretation", "points": null, "reason": "Fixed synthetic fixture: contradictory interpretation requires human review."}
+  ]
+}

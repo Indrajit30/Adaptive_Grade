@@ -1,0 +1,92 @@
+{
+  "version": "openai-standard-text-vision-cache-2026-12-26",
+  "verified_at": "2026-12-26",
+  "valid_until": "2027-01-24",
+  "source": "https://developers.openai.com/api/docs/pricing",
+  "currency": "USD",
+  "service_tier": "default",
+  "models": {
+    "gpt-5.4": {
+      "input_per_million": "2.50",
+      "cached_input_per_million": "0.25",
+      "output_per_million": "15.00",
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "vision": {
+        "patch_size": 32,
+        "multiplier": "1.2",
+        "detail": "original",
+        "max_dimension": 6000,
+        "max_patches": 10000,
+        "source": "https://developers.openai.com/api/docs/guides/images-vision"
+      }
+    },
+    "gpt-6.2-sol": {
+      "input_per_million": "2.00",
+      "cached_input_per_million": "0.10",
+      "output_per_million": "10.00",
+      "cache_write_per_million": {
+        "30m": "2.50",
+        "12h": "5.00"
+      },
+      "cache_write_source": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "vision": {
+        "reservation_method": "input_token_count",
+        "detail": "original",
+        "max_input_tokens": 250000,
+        "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+      }
+    },
+    "gpt-5.4-mini": {
+      "input_per_million": "0.75",
+      "cached_input_per_million": "0.075",
+      "output_per_million": "4.50",
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "vision": {
+        "patch_size": 32,
+        "multiplier": "1.2",
+        "detail": "original",
+        "max_dimension": 6000,
+        "max_patches": 10000,
+        "source": "https://developers.openai.com/api/docs/guides/images-vision"
+      }
+    },
+    "gpt-6-luna": {
+      "input_per_million": "0.10",
+      "cached_input_per_million": "0.01",
+      "output_per_million": "0.50",
+      "cache_write_per_million": {
+        "30m": "0.1250",
+        "12h": "0.250"
+      },
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "cache_write_source": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "verified_at": "2026-12-28",
+      "image_reservation_note": "Diagnostic comparison uses the free Responses input-token counter; no unverified image patch multiplier is assumed.",
+      "vision": {
+        "reservation_method": "input_token_count",
+        "detail": "original",
+        "max_input_tokens": 250000,
+        "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+      }
+    },
+    "gpt-6.1-terra": {
+      "input_per_million": "1.00",
+      "cached_input_per_million": "0.05",
+      "output_per_million": "5.00",
+      "cache_write_per_million": {
+        "30m": "1.2500",
+        "12h": "2.500"
+      },
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "cache_write_source": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "verified_at": "2026-12-28",
+      "image_reservation_note": "Diagnostic comparison uses the free Responses input-token counter; no unverified image patch multiplier is assumed.",
+      "vision": {
+        "reservation_method": "input_token_count",
+        "detail": "original",
+        "max_input_tokens": 250000,
+        "source": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+      }
+    }
+  }
+}
